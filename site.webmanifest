@@ -1,13 +1,12 @@
 {
-  "name": "Quantocos Global Systems LLP",
+  "name": "Quantocos GC³",
   "short_name": "Quantocos",
-  "description": "GC3 - the Global Cloud Capability Center. Subscription pods of human specialists and AI agents.",
-  "start_url": "index.html",
-  "display": "standalone",
-  "background_color": "#080E18",
-  "theme_color": "#080E18",
+  "start_url": "/quantocos-gc3-website/",
+  "display": "browser",
+  "background_color": "#05060a",
+  "theme_color": "#05060a",
   "icons": [
-    { "src": "assets/img/favicon.png", "sizes": "32x32", "type": "image/png" },
-    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+    { "src": "/quantocos-gc3-website/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/quantocos-gc3-website/brand/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
   ]
 }

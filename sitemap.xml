@@ -1,68 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://quantocos.com/capabilities.html</loc></url>
-  <url><loc>https://quantocos.com/careers.html</loc></url>
-  <url><loc>https://quantocos.com/company.html</loc></url>
-  <url><loc>https://quantocos.com/compare.html</loc></url>
-  <url><loc>https://quantocos.com/contact.html</loc></url>
-  <url><loc>https://quantocos.com/contracts.html</loc></url>
-  <url><loc>https://quantocos.com/gc3.html</loc></url>
-  <url><loc>https://quantocos.com/glossary.html</loc></url>
-  <url><loc>https://quantocos.com/index.html</loc></url>
-  <url><loc>https://quantocos.com/industries.html</loc></url>
-  <url><loc>https://quantocos.com/insights.html</loc></url>
-  <url><loc>https://quantocos.com/legal.html</loc></url>
-  <url><loc>https://quantocos.com/onboarding.html</loc></url>
-  <url><loc>https://quantocos.com/prism.html</loc></url>
-  <url><loc>https://quantocos.com/products.html</loc></url>
-  <url><loc>https://quantocos.com/proof.html</loc></url>
-  <url><loc>https://quantocos.com/search.html</loc></url>
-  <url><loc>https://quantocos.com/security.html</loc></url>
-  <url><loc>https://quantocos.com/solutions.html</loc></url>
-  <url><loc>https://quantocos.com/products/apara.html</loc></url>
-  <url><loc>https://quantocos.com/products/april.html</loc></url>
-  <url><loc>https://quantocos.com/products/astx.html</loc></url>
-  <url><loc>https://quantocos.com/products/automate.html</loc></url>
-  <url><loc>https://quantocos.com/products/caksh.html</loc></url>
-  <url><loc>https://quantocos.com/products/cobridge.html</loc></url>
-  <url><loc>https://quantocos.com/products/code.html</loc></url>
-  <url><loc>https://quantocos.com/products/cpiu.html</loc></url>
-  <url><loc>https://quantocos.com/products/d3.html</loc></url>
-  <url><loc>https://quantocos.com/products/friday.html</loc></url>
-  <url><loc>https://quantocos.com/products/gc3.html</loc></url>
-  <url><loc>https://quantocos.com/products/hpcf.html</loc></url>
-  <url><loc>https://quantocos.com/products/interactive-surface.html</loc></url>
-  <url><loc>https://quantocos.com/products/lxp.html</loc></url>
-  <url><loc>https://quantocos.com/products/martech.html</loc></url>
-  <url><loc>https://quantocos.com/products/plan.html</loc></url>
-  <url><loc>https://quantocos.com/products/portal.html</loc></url>
-  <url><loc>https://quantocos.com/products/prism.html</loc></url>
-  <url><loc>https://quantocos.com/products/qore.html</loc></url>
-  <url><loc>https://quantocos.com/products/qrek.html</loc></url>
-  <url><loc>https://quantocos.com/products/saltpetre.html</loc></url>
-  <url><loc>https://quantocos.com/products/sigma.html</loc></url>
-  <url><loc>https://quantocos.com/products/studio.html</loc></url>
-  <url><loc>https://quantocos.com/industries/agencies.html</loc></url>
-  <url><loc>https://quantocos.com/industries/professional.html</loc></url>
-  <url><loc>https://quantocos.com/industries/real-estate.html</loc></url>
-  <url><loc>https://quantocos.com/industries/retail.html</loc></url>
-  <url><loc>https://quantocos.com/industries/saas.html</loc></url>
-  <url><loc>https://quantocos.com/industries/smb.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/automation.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/backoffice.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/creative.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/growth.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/interactive.html</loc></url>
-  <url><loc>https://quantocos.com/capabilities/strategy.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/automation-pod.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/creative-pod.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/digital-pod.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/interactive-pod.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/remau.html</loc></url>
-  <url><loc>https://quantocos.com/solutions/strategy-pod.html</loc></url>
-  <url><loc>https://quantocos.com/pricing.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://quantocos.com/pilot.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://quantocos.com/people.html</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
-  <url><loc>https://quantocos.com/service-terms.html</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
-  <url><loc>https://quantocos.com/sample-statement.html</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/creative/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/creative/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/creative/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/digital/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/digital/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/strategy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/strategy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/strategy/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/interactive/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/interactive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/interactive/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/automation/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/remau/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/remau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/capabilities/remau/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/solutions/internal-communications/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/internal-communications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/internal-communications/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/solutions/external-communications/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/external-communications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/external-communications/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/solutions/growth-and-marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/growth-and-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/growth-and-marketing/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/solutions/business-operations/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/business-operations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/solutions/business-operations/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/industries/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/industries/real-estate/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/real-estate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/real-estate/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/industries/professional-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/professional-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/professional-services/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/industries/retail-ecommerce/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/retail-ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/retail-ecommerce/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/industries/technology-startups/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/technology-startups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/industries/technology-startups/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/gc3/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/gc3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/gc3/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/how-it-works/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/pricing/pilot-sprint/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/pilot-sprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/pilot-sprint/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/pricing/credit-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/credit-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/credit-calculator/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/pricing/custom-pod/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/custom-pod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/pricing/custom-pod/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/why-quantocos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/why-quantocos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/why-quantocos/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/company/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/company/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/company/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/company/structure/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/company/structure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/company/structure/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/trust/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/trust/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/trust/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/trust/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/trust/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/trust/security/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/resources/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/insights/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/insights/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/faq/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/contact/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/book-a-discovery-call/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/book-a-discovery-call/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/book-a-discovery-call/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/legal/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/legal/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/legal/privacy/"/>
+  </url>
+  <url>
+    <loc>https://srinivasgonam.github.io/quantocos-gc3-website/legal/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://srinivasgonam.github.io/quantocos-gc3-website/legal/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srinivasgonam.github.io/quantocos-gc3-website/legal/terms/"/>
+  </url>
 </urlset>
