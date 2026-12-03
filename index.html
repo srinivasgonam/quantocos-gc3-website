@@ -110,6 +110,8 @@
 <link rel="stylesheet" href="assets/css/home-images.css?v=1">
 <link rel="stylesheet" href="assets/css/page-backgrounds.css?v=3">
 <link rel="stylesheet" href="assets/css/consistency.css?v=1">
+<link rel="stylesheet" href="assets/css/photos.css?v=1">
+<script src="assets/js/photos.js?v=1" defer></script>
 </head>
 <body data-page="home" class="has-mobile-cta px-dense px-ledger" data-progress>
 <div class="fx-progress" data-scroll-progress aria-hidden="true"></div>
@@ -267,8 +269,8 @@
   </div>
 </header>
 <main id="main">
-<section data-reveal class="hero hero--panel" data-anim="hero">
-<div class="pbg pbg--soft" aria-hidden="true"><img src="assets/img/bg/footer-aurora.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async"></div>
+<section data-reveal class="hero hero--panel hero--earth" data-anim="hero">
+<div class="earth" data-earth aria-hidden="true"><canvas class="earth__canvas" data-earth-canvas></canvas></div>
   <div class="hero-panel" aria-hidden="true"></div>
   <div class="wrap wrap--wide">
     <div class="hero__inner">
@@ -296,6 +298,18 @@
 
 </section>
 
+<section class="dm-band" aria-labelledby="delivers-h">
+  <div class="wrap wrap--wide dm-head">
+    <h2 id="delivers-h" class="dm-title">What one pod ships</h2>
+    <button type="button" class="dm-toggle" aria-pressed="false" data-dm-toggle><span class="dm-toggle__pause">Pause</span><span class="dm-toggle__play">Play</span></button>
+  </div>
+  <div class="dm" data-dm>
+    <ul class="dm-track" role="list"><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Monthly social packs</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>SEO articles</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Messaging frameworks</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>3D product renders</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#6fe3a0"></span><span>Workflow automation</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Listing films</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Brand guidelines</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>Technical SEO audits</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Market research</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>Social AR filters</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#6fe3a0"></span><span>Automation audits</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Floor-plan animation</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Explainer videos</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>Landing pages</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Brand strategy &amp; positioning</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>WebAR experiences</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Portal cutdowns</span></li></ul>
+    <ul class="dm-track" aria-hidden="true"><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Monthly social packs</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>SEO articles</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Messaging frameworks</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>3D product renders</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#6fe3a0"></span><span>Workflow automation</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Listing films</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Brand guidelines</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>Technical SEO audits</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Market research</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>Social AR filters</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#6fe3a0"></span><span>Automation audits</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Floor-plan animation</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#ff8a5c"></span><span>Explainer videos</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#5cc8ff"></span><span>Landing pages</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#e0a63a"></span><span>Brand strategy &amp; positioning</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#b07dff"></span><span>WebAR experiences</span></li><li class="dm-item"><span class="dm-dot" style="--dm-c:#f2e06d"></span><span>Portal cutdowns</span></li></ul>
+  </div>
+</section>
+
+
 <section data-reveal class="band band--alt" id="monday">
   <div class="wrap wrap--wide">
     <div class="sec-head sec-head--split">
@@ -318,6 +332,7 @@
     </table>
     <p class="small mt-8">Built for foreign SMBs, mid-market teams and the agencies that serve them, across ten industries. <a class="link-arrow" href="industries.html">See the ten</a></p>
   </div>
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h2-connects.webp" srcset="assets/img/photos/h2-connects-768.webp 768w, assets/img/photos/h2-connects.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Four colleagues talking around a meeting table in a bright office" loading="lazy" decoding="async"></figure></div></div>
 </section>
 
 <section data-reveal class="band pod-lab" id="pods" aria-labelledby="pods-title">
@@ -381,6 +396,7 @@
   </div>
   <span id="human-ai" aria-hidden="true"></span>
   
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h4-manager.webp" srcset="assets/img/photos/h4-manager-768.webp 768w, assets/img/photos/h4-manager.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Man in glasses standing with arms crossed while colleagues work at desks behind him in a colourful office" loading="lazy" decoding="async" style="object-position:50% 30%"></figure></div></div>
 </section>
 
 <section class="pod" id="pods-hero" data-i="0" aria-labelledby="pods-hero-title">
@@ -403,6 +419,7 @@
     </div>
   </div>
 
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h5-gates.webp" srcset="assets/img/photos/h5-gates-768.webp 768w, assets/img/photos/h5-gates.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Three people at a table, one signing a document while the other two look on" loading="lazy" decoding="async" style="object-position:50% 30%"></figure></div></div>
 </section>
 
 
@@ -543,6 +560,7 @@
     </div>
     <p class="small mt-6">Prefer to model a month first? <a class="link-arrow" href="#calculator">Open the credit planner</a></p>
   </div>
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h6-commercials.webp" srcset="assets/img/photos/h6-commercials-768.webp 768w, assets/img/photos/h6-commercials.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="952" alt="People seated at desks listening to a presentation in a glass-walled meeting room" loading="lazy" decoding="async"></figure></div></div>
 </section>
 
 <section data-reveal class="band band--deep" id="calculator">
@@ -703,6 +721,7 @@
   <span id="proof" aria-hidden="true"></span>
   <span id="accountability" aria-hidden="true"></span>
   <span id="working-with-us" aria-hidden="true"></span>
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h7-commitments.webp" srcset="assets/img/photos/h7-commitments-768.webp 768w, assets/img/photos/h7-commitments.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Two men shaking hands across a café table with coffee and papers" loading="lazy" decoding="async" style="object-position:50% 35%"></figure></div></div>
 </section>
 
 <section data-reveal class="band band--light" id="vs">
@@ -727,6 +746,7 @@
       </tbody>
     </table>
   </div>
+<div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h1-vendors.webp" srcset="assets/img/photos/h1-vendors-768.webp 768w, assets/img/photos/h1-vendors.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Person working alone under a desk lamp in a dark, empty office at night" loading="lazy" decoding="async"></figure></div></div>
 </section>
 
 <section data-reveal class="band band--light" id="faq" aria-labelledby="faq-title">
@@ -753,6 +773,8 @@
   </div>
 </section>
 
+<section class="band band--deep" style="padding:0"><div class="qp-band"><div class="wrap wrap--wide"><figure class="qp-photo qp-photo--wide" data-qp-reveal><img src="assets/img/photos/h8-start.webp" srcset="assets/img/photos/h8-start-768.webp 768w, assets/img/photos/h8-start.webp 1200w" sizes="(min-width: 1400px) 1360px, 94vw" width="1200" height="675" alt="Two people talking in a bright office corridor while others walk past" loading="lazy" decoding="async" style="object-position:50% 55%"></figure></div></div>
+</section>
 <section data-reveal class="band band--deep cta-band">
   <div class="cta__aurora" aria-hidden="true"></div>
   <div class="cta__grain" aria-hidden="true"></div>
