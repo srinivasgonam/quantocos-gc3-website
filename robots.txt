@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://srinivasgonam.github.io/quantocos-gc3-website/sitemap.xml
+Sitemap: https://quantocos.com/sitemap.xml
